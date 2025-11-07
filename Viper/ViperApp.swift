@@ -8,10 +8,12 @@
 import SwiftUI
 
 @main
-struct ViperApp: App {
-    var body: some Scene {
-        WindowGroup {
-            ContentView()
-        }
-    }
+struct DestinosApp: App {
+var body: some Scene {
+WindowGroup {
+// Em vez de 'ContentView()'
+// Nós pedimos ao nosso Router para construir o primeiro módulo.
+DestinationListRouter.createModule()
+}
+}
 }
